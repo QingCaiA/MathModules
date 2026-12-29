@@ -1,0 +1,19 @@
+{
+  "mode": "joint",
+  "context": "已知 a 为红色、b 为圆形，能否找到同一个既红又圆的对象？",
+  "types": {
+    "a": "Object",
+    "b": "Object"
+  },
+  "slots": {
+    "x": "Object"
+  },
+  "goals": [
+    "red ?x",
+    "round ?x"
+  ],
+  "given": [
+    "red a",
+    "round b"
+  ]
+}

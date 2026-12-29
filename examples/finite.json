@@ -1,0 +1,15 @@
+{
+  "mode": "joint",
+  "context": "同一个集合 A 和一个自映射 f，检查由单射推出双射的路线。",
+  "types": {
+    "A": "Type",
+    "f": "Endo.A"
+  },
+  "goals": [
+    "bij A f"
+  ],
+  "given": [
+    "endo A f",
+    "inj A f"
+  ]
+}
