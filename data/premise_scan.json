@@ -1,0 +1,569 @@
+[
+  {
+    "toolBody": "627607510",
+    "tool": "Walkthrough.combine",
+    "params": [
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "p"
+      },
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "q"
+      },
+      {
+        "type": "p",
+        "proof": true,
+        "name": "left"
+      },
+      {
+        "type": "q",
+        "proof": true,
+        "name": "right"
+      }
+    ],
+    "declared": 4,
+    "context": [
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "p"
+      },
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "q"
+      },
+      {
+        "type": "p",
+        "proof": true,
+        "name": "hp"
+      },
+      {
+        "type": "q",
+        "proof": true,
+        "name": "hq"
+      }
+    ],
+    "callerBody": "2780431802",
+    "caller": "Walkthrough.relay",
+    "applications": [
+      [
+        {
+          "uses": [
+            [
+              0,
+              "p"
+            ]
+          ],
+          "term": "905531182",
+          "refs": [],
+          "head": null,
+          "direct": 0
+        },
+        {
+          "uses": [
+            [
+              1,
+              "q"
+            ]
+          ],
+          "term": "2542924402",
+          "refs": [],
+          "head": null,
+          "direct": 1
+        },
+        {
+          "uses": [
+            [
+              2,
+              "hp"
+            ]
+          ],
+          "term": "2167487590",
+          "refs": [],
+          "head": null,
+          "direct": 2
+        },
+        {
+          "uses": [
+            [
+              3,
+              "hq"
+            ]
+          ],
+          "term": "351589370",
+          "refs": [],
+          "head": null,
+          "direct": 3
+        }
+      ]
+    ]
+  },
+  {
+    "toolBody": "627607510",
+    "tool": "Walkthrough.combine",
+    "params": [
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "p"
+      },
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "q"
+      },
+      {
+        "type": "p",
+        "proof": true,
+        "name": "left"
+      },
+      {
+        "type": "q",
+        "proof": true,
+        "name": "right"
+      }
+    ],
+    "declared": 4,
+    "context": [
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "p"
+      },
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "q"
+      },
+      {
+        "type": "p",
+        "proof": true,
+        "name": "hp"
+      },
+      {
+        "type": "q",
+        "proof": true,
+        "name": "hq"
+      }
+    ],
+    "callerBody": "3771490816",
+    "caller": "Walkthrough.construct",
+    "applications": [
+      [
+        {
+          "uses": [
+            [
+              0,
+              "p"
+            ],
+            [
+              1,
+              "q"
+            ]
+          ],
+          "term": "1364507085",
+          "refs": [
+            "And"
+          ],
+          "head": "And",
+          "direct": null
+        },
+        {
+          "uses": [],
+          "term": "3270818714",
+          "refs": [
+            "True"
+          ],
+          "head": "True",
+          "direct": null
+        },
+        {
+          "uses": [
+            [
+              0,
+              "p"
+            ],
+            [
+              1,
+              "q"
+            ],
+            [
+              2,
+              "hp"
+            ],
+            [
+              3,
+              "hq"
+            ]
+          ],
+          "term": "3992456137",
+          "refs": [
+            "And.intro"
+          ],
+          "head": "And.intro",
+          "direct": null
+        },
+        {
+          "uses": [],
+          "term": "1984799654",
+          "refs": [
+            "True.intro"
+          ],
+          "head": "True.intro",
+          "direct": null
+        }
+      ]
+    ]
+  },
+  {
+    "toolBody": "627607510",
+    "tool": "Walkthrough.combine",
+    "params": [
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "p"
+      },
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "q"
+      },
+      {
+        "type": "p",
+        "proof": true,
+        "name": "left"
+      },
+      {
+        "type": "q",
+        "proof": true,
+        "name": "right"
+      }
+    ],
+    "declared": 4,
+    "context": [
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "p"
+      },
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "q"
+      },
+      {
+        "type": "p",
+        "proof": true,
+        "name": "hp"
+      },
+      {
+        "type": "q",
+        "proof": true,
+        "name": "hq"
+      }
+    ],
+    "callerBody": "4223981796",
+    "caller": "Walkthrough.twice",
+    "applications": [
+      [
+        {
+          "uses": [
+            [
+              0,
+              "p"
+            ]
+          ],
+          "term": "905531182",
+          "refs": [],
+          "head": null,
+          "direct": 0
+        },
+        {
+          "uses": [
+            [
+              1,
+              "q"
+            ]
+          ],
+          "term": "2542924402",
+          "refs": [],
+          "head": null,
+          "direct": 1
+        },
+        {
+          "uses": [
+            [
+              2,
+              "hp"
+            ]
+          ],
+          "term": "2167487590",
+          "refs": [],
+          "head": null,
+          "direct": 2
+        },
+        {
+          "uses": [
+            [
+              3,
+              "hq"
+            ]
+          ],
+          "term": "351589370",
+          "refs": [],
+          "head": null,
+          "direct": 3
+        }
+      ],
+      [
+        {
+          "uses": [
+            [
+              1,
+              "q"
+            ]
+          ],
+          "term": "2542924402",
+          "refs": [],
+          "head": null,
+          "direct": 1
+        },
+        {
+          "uses": [
+            [
+              0,
+              "p"
+            ]
+          ],
+          "term": "905531182",
+          "refs": [],
+          "head": null,
+          "direct": 0
+        },
+        {
+          "uses": [
+            [
+              3,
+              "hq"
+            ]
+          ],
+          "term": "351589370",
+          "refs": [],
+          "head": null,
+          "direct": 3
+        },
+        {
+          "uses": [
+            [
+              2,
+              "hp"
+            ]
+          ],
+          "term": "2167487590",
+          "refs": [],
+          "head": null,
+          "direct": 2
+        }
+      ]
+    ]
+  },
+  {
+    "toolBody": "627607510",
+    "tool": "Walkthrough.combine",
+    "params": [
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "p"
+      },
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "q"
+      },
+      {
+        "type": "p",
+        "proof": true,
+        "name": "left"
+      },
+      {
+        "type": "q",
+        "proof": true,
+        "name": "right"
+      }
+    ],
+    "declared": 4,
+    "context": [
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "p"
+      },
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "q"
+      },
+      {
+        "type": "p",
+        "proof": true,
+        "name": "hp"
+      },
+      {
+        "type": "q",
+        "proof": true,
+        "name": "_hq"
+      }
+    ],
+    "callerBody": "596497068",
+    "caller": "Walkthrough.defer",
+    "applications": [
+      [
+        {
+          "uses": [
+            [
+              0,
+              "p"
+            ]
+          ],
+          "term": "2542924402",
+          "refs": [],
+          "head": null,
+          "direct": 0
+        },
+        {
+          "uses": [
+            [
+              1,
+              "q"
+            ]
+          ],
+          "term": "2167487590",
+          "refs": [],
+          "head": null,
+          "direct": 1
+        },
+        {
+          "uses": [
+            [
+              2,
+              "hp"
+            ]
+          ],
+          "term": "351589370",
+          "refs": [],
+          "head": null,
+          "direct": 2
+        }
+      ]
+    ]
+  },
+  {
+    "toolBody": "627607510",
+    "tool": "Walkthrough.start",
+    "params": [
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "p"
+      },
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "q"
+      },
+      {
+        "type": "p",
+        "proof": true,
+        "name": "hp"
+      },
+      {
+        "type": "q",
+        "proof": true,
+        "name": "_hq"
+      }
+    ],
+    "declared": 3,
+    "context": [
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "p"
+      },
+      {
+        "type": "Prop",
+        "proof": false,
+        "name": "q"
+      },
+      {
+        "type": "p",
+        "proof": true,
+        "name": "hp"
+      },
+      {
+        "type": "q",
+        "proof": true,
+        "name": "hq"
+      }
+    ],
+    "callerBody": "2898409519",
+    "caller": "Walkthrough.finish",
+    "applications": [
+      [
+        {
+          "uses": [
+            [
+              0,
+              "p"
+            ]
+          ],
+          "term": "905531182",
+          "refs": [],
+          "head": null,
+          "direct": 0
+        },
+        {
+          "uses": [
+            [
+              1,
+              "q"
+            ]
+          ],
+          "term": "2542924402",
+          "refs": [],
+          "head": null,
+          "direct": 1
+        },
+        {
+          "uses": [
+            [
+              2,
+              "hp"
+            ]
+          ],
+          "term": "2167487590",
+          "refs": [],
+          "head": null,
+          "direct": 2
+        },
+        {
+          "uses": [
+            [
+              3,
+              "hq"
+            ]
+          ],
+          "term": "351589370",
+          "refs": [],
+          "head": null,
+          "direct": 3
+        }
+      ]
+    ]
+  }
+]

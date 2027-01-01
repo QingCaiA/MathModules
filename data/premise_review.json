@@ -1,0 +1,154 @@
+{
+  "format": 1,
+  "scan_sha256": "b7af134088b0eb12c6a4f57a31aec048076ffd7929ef1e92700d08fea64325e4",
+  "boundaries": [
+    {
+      "id": "without-right",
+      "witness": "p = True，q = False。",
+      "blocks": "只凭 p 就断言 p ∧ q。",
+      "preserves": "同时具有 p 与 q 的证明时，仍可构造 p ∧ q。"
+    }
+  ],
+  "reviews": [
+    {
+      "caller": "Walkthrough.relay",
+      "tool": "Walkthrough.combine",
+      "applications": [
+        {
+          "arguments_sha256": "75e5d92d3707c9d59e7cfd8174851213729c469989676d5a9a93d1edd833dd25",
+          "slots": {
+            "3": {
+              "name": "left",
+              "kind": "kept",
+              "argument": "hp",
+              "reason": "直接传入调用者的假设。"
+            },
+            "4": {
+              "name": "right",
+              "kind": "kept",
+              "argument": "hq",
+              "reason": "直接传入调用者的假设。"
+            }
+          },
+          "cases": []
+        }
+      ]
+    },
+    {
+      "caller": "Walkthrough.construct",
+      "tool": "Walkthrough.combine",
+      "applications": [
+        {
+          "arguments_sha256": "3e31a6eebf0ac7ce5e42a90e259ba141a301cb958c7224b0f392d981314007a5",
+          "slots": {
+            "3": {
+              "name": "left",
+              "kind": "built",
+              "argument": "And.intro hp hq",
+              "reason": "用 hp 和 hq 在本步构造合取证明，两项原始假设仍然保留。"
+            },
+            "4": {
+              "name": "right",
+              "kind": "special",
+              "argument": "True.intro",
+              "reason": "将第二个命题特化为 True 后，它有直接证明。"
+            }
+          },
+          "cases": []
+        }
+      ]
+    },
+    {
+      "caller": "Walkthrough.twice",
+      "tool": "Walkthrough.combine",
+      "applications": [
+        {
+          "arguments_sha256": "75e5d92d3707c9d59e7cfd8174851213729c469989676d5a9a93d1edd833dd25",
+          "slots": {
+            "3": {
+              "name": "left",
+              "kind": "kept",
+              "argument": "hp",
+              "reason": "直接传入调用者的假设。"
+            },
+            "4": {
+              "name": "right",
+              "kind": "kept",
+              "argument": "hq",
+              "reason": "直接传入调用者的假设。"
+            }
+          },
+          "cases": []
+        },
+        {
+          "arguments_sha256": "06e2db18557940afed9d21f603e5f9201df699a7cef664face6458d8657613c8",
+          "slots": {
+            "3": {
+              "name": "left",
+              "kind": "kept",
+              "argument": "hq",
+              "reason": "直接传入调用者的假设。"
+            },
+            "4": {
+              "name": "right",
+              "kind": "kept",
+              "argument": "hp",
+              "reason": "直接传入调用者的假设。"
+            }
+          },
+          "cases": []
+        }
+      ]
+    },
+    {
+      "caller": "Walkthrough.defer",
+      "tool": "Walkthrough.combine",
+      "applications": [
+        {
+          "arguments_sha256": "3d01d400813e8ead2d9142d8c8737e3cfb934e8d505938af6f75ad2be6095ae0",
+          "slots": {
+            "3": {
+              "name": "left",
+              "kind": "kept",
+              "argument": "hp",
+              "reason": "直接传入调用者的假设。"
+            },
+            "4": {
+              "name": "right",
+              "kind": "kept",
+              "argument": "未传入",
+              "reason": "这里只部分应用了工具，后续调用仍须传入 q 的证明。"
+            }
+          },
+          "cases": [
+            "without-right"
+          ]
+        }
+      ]
+    },
+    {
+      "caller": "Walkthrough.finish",
+      "tool": "Walkthrough.start",
+      "applications": [
+        {
+          "arguments_sha256": "75e5d92d3707c9d59e7cfd8174851213729c469989676d5a9a93d1edd833dd25",
+          "slots": {
+            "3": {
+              "name": "hp",
+              "kind": "kept",
+              "argument": "hp",
+              "reason": "直接传入调用者的假设。"
+            },
+            "4": {
+              "name": "_hq",
+              "kind": "expanded",
+              "argument": "hq",
+              "reason": "展开返回类型 Tail 后才出现的输入，直接传入 hq。"
+            }
+          },
+          "cases": []
+        }
+      ]
+    }
+  ]
+}
